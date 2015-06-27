@@ -5,7 +5,7 @@
 # Gems
 
 ## Install bundler
-Follow the instructions on http://bundler.io/
+Follow the instructions on <http://bundler.io/>
 
 ## To install gems
 `bundle install`
@@ -18,6 +18,7 @@ Follow the instructions on http://bundler.io/
 ## Download dump file from Heroku
 
 ``$ heroku pg:backups capture`
+
 `$ curl -o pine_dev.dump `heroku pg:backups pineproject.herokuapp.com```
 
 ## Restore to local database
