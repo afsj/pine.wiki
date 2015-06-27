@@ -1,11 +1,22 @@
 # Repository
 
-git clone https://github.com/afsj/pine
-
-# Bundler
-
-To install --> http://bundler.io/
+`git clone https://github.com/afsj/pine`
 
 # Gems
 
-`> bundle install`
+Install bundler first. Follow the instructions on http://bundler.io/
+
+To install gems
+`bundle install`
+
+# Database
+
+Create database
+`$ rake db:create`
+
+Download dump file from Heroku
+`$ heroku pg:backups capture`
+`$ curl -o pine_dev.dump `heroku pg:backups pineproject.herokuapp.com``
+
+Restore to local database
+`$  pg_restore --verbose --clean --no-acl --no-owner -h localhost -U myuser -d mydb latest.dump`
