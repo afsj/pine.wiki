@@ -8,4 +8,4 @@ To install --> http://bundler.io/
 
 # Gems
 
-> bundle install
+`> bundle install`
