@@ -19,7 +19,7 @@ Follow the instructions on http://bundler.io/
 
 `$ heroku pg:backups capture`
 
-`$ curl -o pine_dev.dump `heroku pg:backups pineproject.herokuapp.com``
+``$ curl -o pine_dev.dump `heroku pg:backups pineproject.herokuapp.com```
 
 ## Restore to local database
 `$  pg_restore --verbose --clean --no-acl --no-owner -h localhost -U myuser -d mydb latest.dump`
