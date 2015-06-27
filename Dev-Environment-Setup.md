@@ -16,7 +16,9 @@ Follow the instructions on http://bundler.io/
 `$ rake db:create`
 
 ## Download dump file from Heroku
+
 `$ heroku pg:backups capture`
+
 `$ curl -o pine_dev.dump `heroku pg:backups pineproject.herokuapp.com``
 
 ## Restore to local database
